@@ -1,0 +1,26 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local virtualenvs / editors
+.venv/
+venv/
+.vscode/
+.idea/
+*.swp
+
+# Local-only artifacts (never commit real SMBIOS, logs, or dumps)
+*.local
+*.private
+*.bak
+*.orig
+*.rej
+
+# Keep the repo's own validation evidence
+!logs/*.txt
+!logs/*.csv

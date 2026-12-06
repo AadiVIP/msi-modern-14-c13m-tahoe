@@ -1,0 +1,214 @@
+=== OpenCore EFI verification ===
+Repo: msi-modern-14-c13m-tahoe
+
+PASS  EFI/BOOT/BOOTx64.efi exists
+PASS  EFI/OC/OpenCore.efi exists
+PASS  config-install.plist exists
+PASS  config.plist exists
+
+--- config-install.plist ---
+PASS  config-install.plist: SMBIOS is MacBookPro16,2
+PASS  config-install.plist: ProcessorType is 3841
+PASS  config-install.plist: SpoofVendor is true
+PASS  config-install.plist: UpdateSMBIOSMode is Custom
+PASS  config-install.plist: SecureBootModel is Disabled
+PASS  config-install.plist: Misc > Debug > Target is 67
+PASS  config-install.plist: PickerMode is Builtin
+PASS  config-install.plist: CustomSMBIOSGuid is true
+PASS  config-install.plist: Cpuid1Data matches the build
+PASS  config-install.plist: Cpuid1Mask matches the build
+PASS  config-install.plist: Kernel > Add has at least 28 entries
+PASS  config-install.plist: Lilu is the first kext
+PASS  config-install.plist: VirtualSMC is the second kext
+PASS  config-install.plist: itlwm.kext is present and disabled
+PASS  config-install.plist: AirportItlwm.kext is enabled
+PASS  config-install.plist: AirportItlwm MinKernel is 25.0.0
+PASS  config-install.plist: AirportItlwm MaxKernel is 25.99.99
+PASS  config-install.plist: SSDT-USB-Reset.aml is enabled
+PASS  config-install.plist: no fake EC (SSDT-EC0.aml) is enabled
+PASS  config-install.plist: _OSI -> XOSI patch exists
+PASS  config-install.plist: _OSI -> XOSI patch is scoped to DSDT
+PASS  config-install.plist: _OSI -> XOSI patch is enabled
+PASS  config-install.plist: boot-args is present
+PASS  config-install.plist: boot-args is listed in NVRAM > Delete
+PASS  config-install.plist: iGPU AAPL,ig-platform-id is 0000499A
+PASS  config-install.plist: iGPU device-id is 499A0000
+PASS  config-install.plist: HDA layout-id is 5
+PASS  config-install.plist: UEFI Output Resolution is Max or 1024x768
+PASS  config-install.plist: ACPI file exists: SSDT-XOSI.aml
+PASS  config-install.plist: ACPI file exists: SSDT-PLUG-ALT.aml
+PASS  config-install.plist: ACPI file exists: SSDT-RTCAWAC.aml
+PASS  config-install.plist: ACPI file exists: SSDT-PNLF.aml
+PASS  config-install.plist: ACPI file exists: SSDT-SBUS-MCHC.aml
+PASS  config-install.plist: ACPI file exists: SSDT-USBX.aml
+PASS  config-install.plist: ACPI file exists: SSDT-USB-Reset.aml
+PASS  config-install.plist: kext bundle exists: Lilu.kext
+PASS  config-install.plist: kext executable exists: Lilu.kext/Contents/MacOS/Lilu
+PASS  config-install.plist: kext bundle exists: VirtualSMC.kext
+PASS  config-install.plist: kext executable exists: VirtualSMC.kext/Contents/MacOS/VirtualSMC
+PASS  config-install.plist: kext bundle exists: SMCBatteryManager.kext
+PASS  config-install.plist: kext executable exists: SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager
+PASS  config-install.plist: kext bundle exists: SMCProcessor.kext
+PASS  config-install.plist: kext executable exists: SMCProcessor.kext/Contents/MacOS/SMCProcessor
+PASS  config-install.plist: kext bundle exists: WhateverGreen.kext
+PASS  config-install.plist: kext executable exists: WhateverGreen.kext/Contents/MacOS/WhateverGreen
+PASS  config-install.plist: kext bundle exists: AppleALC.kext
+PASS  config-install.plist: kext executable exists: AppleALC.kext/Contents/MacOS/AppleALC
+PASS  config-install.plist: kext bundle exists: NVMeFix.kext
+PASS  config-install.plist: kext executable exists: NVMeFix.kext/Contents/MacOS/NVMeFix
+PASS  config-install.plist: kext bundle exists: RestrictEvents.kext
+PASS  config-install.plist: kext executable exists: RestrictEvents.kext/Contents/MacOS/RestrictEvents
+PASS  config-install.plist: kext bundle exists: BrightnessKeys.kext
+PASS  config-install.plist: kext executable exists: BrightnessKeys.kext/Contents/MacOS/BrightnessKeys
+PASS  config-install.plist: kext bundle exists: IntelBluetoothFirmware.kext
+PASS  config-install.plist: kext executable exists: IntelBluetoothFirmware.kext/Contents/MacOS/IntelBluetoothFirmware
+PASS  config-install.plist: kext bundle exists: IntelBTPatcher.kext
+PASS  config-install.plist: kext executable exists: IntelBTPatcher.kext/Contents/MacOS/IntelBTPatcher
+PASS  config-install.plist: kext bundle exists: BlueToolFixup.kext
+PASS  config-install.plist: kext executable exists: BlueToolFixup.kext/Contents/MacOS/BlueToolFixup
+PASS  config-install.plist: kext bundle exists: USBToolBox.kext
+PASS  config-install.plist: kext executable exists: USBToolBox.kext/Contents/MacOS/USBToolBox
+PASS  config-install.plist: kext bundle exists: UTBMap.kext
+PASS  config-install.plist: kext bundle exists: VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext
+PASS  config-install.plist: kext executable exists: VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices
+PASS  config-install.plist: kext bundle exists: VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext
+PASS  config-install.plist: kext executable exists: VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO
+PASS  config-install.plist: kext bundle exists: VoodooI2C.kext
+PASS  config-install.plist: kext executable exists: VoodooI2C.kext/Contents/MacOS/VoodooI2C
+PASS  config-install.plist: kext bundle exists: VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext
+PASS  config-install.plist: kext executable exists: VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput
+PASS  config-install.plist: kext bundle exists: VoodooI2CHID.kext
+PASS  config-install.plist: kext executable exists: VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID
+PASS  config-install.plist: kext bundle exists: VoodooPS2Controller.kext
+PASS  config-install.plist: kext executable exists: VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller
+PASS  config-install.plist: kext bundle exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext
+PASS  config-install.plist: kext executable exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard
+PASS  config-install.plist: kext bundle exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext
+PASS  config-install.plist: kext executable exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse
+PASS  config-install.plist: kext bundle exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext
+PASS  config-install.plist: kext executable exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad
+PASS  config-install.plist: kext bundle exists: XHCI-unsupported.kext
+PASS  config-install.plist: kext bundle exists: AirportItlwm.kext
+PASS  config-install.plist: kext executable exists: AirportItlwm.kext/Contents/MacOS/AirportItlwm
+PASS  config-install.plist: driver exists: OpenRuntime.efi
+PASS  config-install.plist: driver exists: HfsPlus.efi
+PASS  config-install.plist: driver exists: ResetNvramEntry.efi
+
+--- config.plist ---
+PASS  config.plist: SMBIOS is MacBookPro16,2
+PASS  config.plist: ProcessorType is 3841
+PASS  config.plist: SpoofVendor is true
+PASS  config.plist: UpdateSMBIOSMode is Custom
+PASS  config.plist: SecureBootModel is Disabled
+PASS  config.plist: Misc > Debug > Target is 67
+PASS  config.plist: PickerMode is Builtin
+PASS  config.plist: CustomSMBIOSGuid is true
+PASS  config.plist: Cpuid1Data matches the build
+PASS  config.plist: Cpuid1Mask matches the build
+PASS  config.plist: Kernel > Add has at least 28 entries
+PASS  config.plist: Lilu is the first kext
+PASS  config.plist: VirtualSMC is the second kext
+PASS  config.plist: itlwm.kext is present and disabled
+PASS  config.plist: AirportItlwm.kext is enabled
+PASS  config.plist: AirportItlwm MinKernel is 25.0.0
+PASS  config.plist: AirportItlwm MaxKernel is 25.99.99
+PASS  config.plist: SSDT-USB-Reset.aml is enabled
+PASS  config.plist: no fake EC (SSDT-EC0.aml) is enabled
+PASS  config.plist: _OSI -> XOSI patch exists
+PASS  config.plist: _OSI -> XOSI patch is scoped to DSDT
+PASS  config.plist: _OSI -> XOSI patch is enabled
+PASS  config.plist: boot-args is present
+PASS  config.plist: boot-args is listed in NVRAM > Delete
+PASS  config.plist: iGPU AAPL,ig-platform-id is 0000499A
+PASS  config.plist: iGPU device-id is 499A0000
+PASS  config.plist: HDA layout-id is 5
+PASS  config.plist: UEFI Output Resolution is Max or 1024x768
+PASS  config.plist: ACPI file exists: SSDT-XOSI.aml
+PASS  config.plist: ACPI file exists: SSDT-PLUG-ALT.aml
+PASS  config.plist: ACPI file exists: SSDT-RTCAWAC.aml
+PASS  config.plist: ACPI file exists: SSDT-PNLF.aml
+PASS  config.plist: ACPI file exists: SSDT-SBUS-MCHC.aml
+PASS  config.plist: ACPI file exists: SSDT-USBX.aml
+PASS  config.plist: ACPI file exists: SSDT-USB-Reset.aml
+PASS  config.plist: kext bundle exists: Lilu.kext
+PASS  config.plist: kext executable exists: Lilu.kext/Contents/MacOS/Lilu
+PASS  config.plist: kext bundle exists: VirtualSMC.kext
+PASS  config.plist: kext executable exists: VirtualSMC.kext/Contents/MacOS/VirtualSMC
+PASS  config.plist: kext bundle exists: SMCBatteryManager.kext
+PASS  config.plist: kext executable exists: SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager
+PASS  config.plist: kext bundle exists: SMCProcessor.kext
+PASS  config.plist: kext executable exists: SMCProcessor.kext/Contents/MacOS/SMCProcessor
+PASS  config.plist: kext bundle exists: WhateverGreen.kext
+PASS  config.plist: kext executable exists: WhateverGreen.kext/Contents/MacOS/WhateverGreen
+PASS  config.plist: kext bundle exists: NootedGreen.kext
+PASS  config.plist: kext executable exists: NootedGreen.kext/Contents/MacOS/NootedGreen
+PASS  config.plist: kext bundle exists: AppleALC.kext
+PASS  config.plist: kext executable exists: AppleALC.kext/Contents/MacOS/AppleALC
+PASS  config.plist: kext bundle exists: NVMeFix.kext
+PASS  config.plist: kext executable exists: NVMeFix.kext/Contents/MacOS/NVMeFix
+PASS  config.plist: kext bundle exists: RestrictEvents.kext
+PASS  config.plist: kext executable exists: RestrictEvents.kext/Contents/MacOS/RestrictEvents
+PASS  config.plist: kext bundle exists: CpuTopologyRebuild.kext
+PASS  config.plist: kext executable exists: CpuTopologyRebuild.kext/Contents/MacOS/CpuTopologyRebuild
+PASS  config.plist: kext bundle exists: BrightnessKeys.kext
+PASS  config.plist: kext executable exists: BrightnessKeys.kext/Contents/MacOS/BrightnessKeys
+PASS  config.plist: kext bundle exists: IntelBluetoothFirmware.kext
+PASS  config.plist: kext executable exists: IntelBluetoothFirmware.kext/Contents/MacOS/IntelBluetoothFirmware
+PASS  config.plist: kext bundle exists: IntelBTPatcher.kext
+PASS  config.plist: kext executable exists: IntelBTPatcher.kext/Contents/MacOS/IntelBTPatcher
+PASS  config.plist: kext bundle exists: BlueToolFixup.kext
+PASS  config.plist: kext executable exists: BlueToolFixup.kext/Contents/MacOS/BlueToolFixup
+PASS  config.plist: kext bundle exists: USBToolBox.kext
+PASS  config.plist: kext executable exists: USBToolBox.kext/Contents/MacOS/USBToolBox
+PASS  config.plist: kext bundle exists: UTBMap.kext
+PASS  config.plist: kext bundle exists: VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext
+PASS  config.plist: kext executable exists: VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices
+PASS  config.plist: kext bundle exists: VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext
+PASS  config.plist: kext executable exists: VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO
+PASS  config.plist: kext bundle exists: VoodooI2C.kext
+PASS  config.plist: kext executable exists: VoodooI2C.kext/Contents/MacOS/VoodooI2C
+PASS  config.plist: kext bundle exists: VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext
+PASS  config.plist: kext executable exists: VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput
+PASS  config.plist: kext bundle exists: VoodooI2CHID.kext
+PASS  config.plist: kext executable exists: VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID
+PASS  config.plist: kext bundle exists: VoodooPS2Controller.kext
+PASS  config.plist: kext executable exists: VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller
+PASS  config.plist: kext bundle exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext
+PASS  config.plist: kext executable exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard
+PASS  config.plist: kext bundle exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext
+PASS  config.plist: kext executable exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse
+PASS  config.plist: kext bundle exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext
+PASS  config.plist: kext executable exists: VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad
+PASS  config.plist: kext bundle exists: XHCI-unsupported.kext
+PASS  config.plist: kext bundle exists: AirportItlwm.kext
+PASS  config.plist: kext executable exists: AirportItlwm.kext/Contents/MacOS/AirportItlwm
+PASS  config.plist: driver exists: OpenRuntime.efi
+PASS  config.plist: driver exists: HfsPlus.efi
+PASS  config.plist: driver exists: ResetNvramEntry.efi
+
+--- Stage-specific checks ---
+PASS  config-install.plist: NootedGreen is disabled
+PASS  config-install.plist: CpuTopologyRebuild is disabled
+PASS  config-install.plist: boot-args contains -vi2c-force-polling
+PASS  config-install.plist: boot-args does not enable NootedGreen
+PASS  config-install.plist: HideAuxiliary is false (installer visible)
+PASS  config-install.plist: Timeout is 0
+PASS  config-install.plist: UEFI resolution is 1024x768
+PASS  config.plist: NootedGreen is enabled
+PASS  config.plist: NootedGreen MinKernel is 25.0.0
+PASS  config.plist: CpuTopologyRebuild is enabled
+PASS  config.plist: boot-args contains -ngreentglwithgfx
+PASS  config.plist: boot-args contains ngreen-eu=80
+PASS  config.plist: boot-args contains ngreen-l3=6
+PASS  config.plist: boot-args contains amfi_get_out_of_my_way=1
+PASS  config.plist: boot-args contains gfxrst=1
+PASS  config.plist: csr-active-config is 0x0A13
+PASS  config.plist: HideAuxiliary is true
+PASS  config.plist: Timeout is 1
+PASS  config.plist: UEFI resolution is Max
+
+=== Summary ===
+Passed: 199
+Failed: 0
+
+RESULT: PASS

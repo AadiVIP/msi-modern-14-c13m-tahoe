@@ -1,0 +1,26 @@
+# Normalize documentation and source text to LF in the repository.
+* text=auto
+
+*.md text eol=lf
+*.txt text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.plist text eol=lf
+*.dsl text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+LICENSE text eol=lf
+
+# The EFI must be byte-identical: kext code signatures and the manifest hashes
+# depend on exact file contents. Never apply EOL conversion or filters here.
+EFI/** binary
+
+# Standalone firmware/disk images outside EFI, if any are added later.
+*.aml binary
+*.efi binary
+*.bin binary
+*.rom binary
+*.png binary
+*.jpg binary
+*.icns binary
